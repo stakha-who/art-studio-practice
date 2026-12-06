@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.class
+java/target/
+/.venv/
+/work/
+/coverage-runs/
+/.model-tools/
+/check-runs/
